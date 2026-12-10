@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://jcrt.org/archives/25.3/caivano/#article",
+  "name": "Populism and the Conditions of Political Intelligibility",
+  "headline": "Populism and the Conditions of Political Intelligibility",
+  "description": "Dean Caivano examines how populist speech sustains the attribution of political action as authority disperses across institutions and systems.",
+  "url": "https://jcrt.org/archives/25.3/caivano/",
+  "inLanguage": "en",
+  "datePublished": "2026",
+  "copyrightNotice": "© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. Authors retain copyright.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "image": "https://files.jcrt.org/images/jcrt-open-graph.webp",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Dean Caivano",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0000-0002-5355-7027",
+          "url": "https://orcid.org/0000-0002-5355-7027"
+        }
+      ],
+      "sameAs": [
+        "https://orcid.org/0000-0002-5355-7027"
+      ]
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Whitestone Publications",
+    "url": "https://thewhitestonefoundation.org/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jcrt.org/archives/25.3/caivano/"
+  },
+  "abstract": "Populism is often described as an ideology, a style, or a form of political articulation. Such descriptions assume a field in which political life appears as the outcome of identifiable action, with agents locatable, causality narrated, and responsibility assigned. I begin with the difficulty that this field can no longer be assumed in these terms. The political-theological tradition secures this relation by locating power at the point of sovereign decision; contemporary governance complicates that decisionist form. Authority circulates through administrative procedures, economic processes, and technical systems that disperse decision-making across sites that resist localization, producing effects that do not readily appear as the deeds of a “who.” Rather than asking what populism is, I examine how political reality continues to appear as the result of attributable action under these conditions. A series of speeches by Donald Trump—the 2017 inaugural address, the 2025 inaugural address, the 2025 address to the United Nations, and the 2026 State of the Union—provides the analytic terrain. These texts are approached not as representative instances but as sites where distinct operations on political intelligibility can be isolated: the transfer of agency from institutions to a unified subject, the temporal closure that secures the relation between action and outcome, the translation of dispersed processes into the language of sovereign action, and the repetition through which these relations are reproduced within routine discourse. These operations do not resolve the instability of attribution. They sustain a field in which political life can be apprehended as the outcome of action even as the conditions that would secure that apprehension recede. Populism, in this sense, does not name a stable object or a discrete political form. It marks a set of practices through which the relation between action and agent is sustained under conditions in which attribution no longer holds without strain.",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "The Journal for Cultural and Religious Theory",
+    "url": "https://jcrt.org",
+    "issn": "1530-5228"
+  },
+  "identifier": "H-22F0c",
+  "volumeNumber": "25",
+  "issueNumber": "3",
+  "pagination": "311-328",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://files.jcrt.org/archives/25.3/caivano.pdf"
+  },
+  "keywords": [
+    "populism",
+    "political intelligibility",
+    "attribution of action",
+    "distributed agency",
+    "sovereignty",
+    "political theology",
+    "Donald Trump"
+  ]
+}

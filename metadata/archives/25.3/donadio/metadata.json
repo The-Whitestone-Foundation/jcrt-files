@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://jcrt.org/archives/25.3/donadio/#article",
+  "name": "The New Sultan? Populism and Democratic Disfigurement in Turkey",
+  "headline": "The New Sultan? Populism and Democratic Disfigurement in Turkey",
+  "description": "Mariam Donadio uses Nadia Urbinati’s account of democratic disfigurement to examine populism, representation, and Recep Tayyip Erdoğan’s rise in Turkey.",
+  "url": "https://jcrt.org/archives/25.3/donadio/",
+  "inLanguage": "en",
+  "datePublished": "2026",
+  "copyrightNotice": "© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. Authors retain copyright.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "image": "https://files.jcrt.org/images/jcrt-open-graph.webp",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mariam Donadio"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Whitestone Publications",
+    "url": "https://thewhitestonefoundation.org/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jcrt.org/archives/25.3/donadio/"
+  },
+  "abstract": "This article examines the prominence of populism in modern democracies through Nadia Urbinati’s account of democratic disfigurement. Following Urbinati, I argue that populism is a democratic phenomenon that disfigures the three democratic pillars: the people, the principle of majority, and representation. In taking populism’s claim of embodying the true will of the people seriously, I seek to address a fundamental tension in the populism paradigm: the people are both the source of populism’s legitimacy and the limit of its power. In an effort to further understand this tension, I consider the case of Recep Tayyip Erdoğan in Turkey, who has been described as “the new Sultan,” “the most dangerous man in the Middle East,” and a “warning to Europe.” Though Erdoğan poses serious threats to Turkey’s democratic vitality, I argue that his success in consolidating power is not due to his uniqueness as a political actor but instead stems from a long-standing tradition in Turkish politics of constructing and representing “the people” through exclusionary means.",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "The Journal for Cultural and Religious Theory",
+    "url": "https://jcrt.org",
+    "issn": "1530-5228"
+  },
+  "identifier": "dKYNcFw",
+  "volumeNumber": "25",
+  "issueNumber": "3",
+  "pagination": "329-341",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://files.jcrt.org/archives/25.3/donadio.pdf"
+  },
+  "keywords": [
+    "populism",
+    "democratic disfigurement",
+    "Turkey",
+    "Recep Tayyip Erdoğan",
+    "Nadia Urbinati",
+    "political representation"
+  ]
+}

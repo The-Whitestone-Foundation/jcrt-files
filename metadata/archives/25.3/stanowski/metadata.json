@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://jcrt.org/archives/25.3/stanowski/#article",
+  "name": "Populism, Symbolic Violence, and Synodality: A Comparative Study of the Pontificates of John Paul II and Francis",
+  "headline": "Populism, Symbolic Violence, and Synodality: A Comparative Study of the Pontificates of John Paul II and Francis",
+  "description": "Tomasz-Łukasz Stanowski compares how John Paul II and Francis exercise papal authority through pastoral populism, symbolic violence, and synodality.",
+  "url": "https://jcrt.org/archives/25.3/stanowski/",
+  "inLanguage": "en",
+  "datePublished": "2026",
+  "copyrightNotice": "© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. Authors retain copyright.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "image": "https://files.jcrt.org/images/jcrt-open-graph.webp",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Tomasz-Łukasz Stanowski",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0000-0002-7462-9667",
+          "url": "https://orcid.org/0000-0002-7462-9667"
+        }
+      ],
+      "sameAs": [
+        "https://orcid.org/0000-0002-7462-9667"
+      ]
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Whitestone Publications",
+    "url": "https://thewhitestonefoundation.org/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jcrt.org/archives/25.3/stanowski/"
+  },
+  "abstract": "This article offers a philosophical and theological comparison of the pontificates of John Paul II and Francis through the categories of pastoral populism, symbolic violence, and synodality. It argues that the familiar opposition between John Paul II’s doctrinal clarity and Francis’s pastoral, mercy-centered, and synodal language obscures a deeper continuity: both pontificates operate through the representation of a privileged ecclesial subject and thereby shape the conditions under which Catholic voices become audible, credible, or suspect. John Paul II articulates this representative structure through Christological personalism, moral normativity, and juridical-doctrinal primacy; Francis reconfigures it through the language of the People of God, peripheries, discernment, and process. Reading magisterial, liturgical, and synodal texts through a controlled philosophical apparatus drawn from theories of populist representation, symbolic power, performative injury, and the decision on the exception, the article examines how papal authority organizes the recognizability of Catholic form. The comparison follows moral authority, liturgical continuity, and the relation between consultation and decision across both pontificates. The article contends that symbolic violence in the contemporary Church does not consist simply in the exercise of authority, but in the moral classification of disagreement before argument is heard. The central problem, therefore, is not whether truth or mercy should prevail, but how papal representation determines which forms of doctrine, memory, dissent, and fidelity may appear as mature expressions of Catholic form.",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "The Journal for Cultural and Religious Theory",
+    "url": "https://jcrt.org",
+    "issn": "1530-5228"
+  },
+  "identifier": "rLJFiyr",
+  "volumeNumber": "25",
+  "issueNumber": "3",
+  "pagination": "396-416",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://files.jcrt.org/archives/25.3/stanowski.pdf"
+  },
+  "keywords": [
+    "pastoral populism",
+    "symbolic violence",
+    "synodality",
+    "John Paul II",
+    "Pope Francis",
+    "papal authority"
+  ]
+}

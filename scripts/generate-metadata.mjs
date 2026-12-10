@@ -108,6 +108,8 @@ function resolveDateStr(data, issueMeta) {
 	if (own.length === 3) return `${own[0]}-${pad2(own[1])}-${pad2(own[2])}`;
 	const fromIssue = parseDateParts(issueMeta);
 	if (fromIssue.length === 3) return `${fromIssue[0]}-${pad2(fromIssue[1])}-${pad2(fromIssue[2])}`;
+	const publication = String(issueMeta?.publication_date ?? "");
+	if (/^\d{4}(?:-\d{2}-\d{2})?$/.test(publication)) return publication;
 	const year = parseYear(data) || parseYear(issueMeta);
 	return year ? `${year}-01-01` : "";
 }
@@ -167,7 +169,7 @@ function buildArchiveMetadata(entry, data) {
 		"url": entry.pageUrl,
 		"inLanguage": "en",
 		"datePublished": dateStr,
-		"dateModified": dateStr,
+		...(dateStr.length === 10 ? { dateModified: dateStr } : {}),
 		"copyrightNotice": isCcBy(data, dateStr) ? CC_RIGHTS : RIGHTS,
 		"license": isCcBy(data, dateStr) ? CC_URL : RIGHTS_URL,
 		"image": OG_IMAGE,

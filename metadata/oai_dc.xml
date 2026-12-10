@@ -2,7 +2,7 @@
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <responseDate>2026-09-09T18:32:30.286Z</responseDate>
+  <responseDate>2026-12-10T16:51:28Z</responseDate>
   <request verb="ListRecords" metadataPrefix="oai_dc">https://jcrt.org/sitemaps/oai_dc.xml</request>
   <ListRecords>
     <record>
@@ -32907,6 +32907,260 @@
           <dc:subject>Tijānīyah</dc:subject>
           <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
           <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 2, pp. 281-299</dc:source>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:jcrt.org:archives:25.3:caivano</identifier>
+        <datestamp>2026-12-10</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Populism and the Conditions of Political Intelligibility</dc:title>
+          <dc:creator>Dean Caivano</dc:creator>
+          <dc:publisher>Whitestone Foundation</dc:publisher>
+          <dc:date>2026</dc:date>
+          <dc:type>article</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:language>en</dc:language>
+          <dc:identifier>1530-5228</dc:identifier>
+          <dc:identifier>https://files.jcrt.org/archives/25.3/caivano.pdf</dc:identifier>
+          <dc:relation>https://files.jcrt.org/archives/25.3/caivano.pdf</dc:relation>
+          <dc:description>Populism is often described as an ideology, a style, or a form of political articulation. Such descriptions assume a field in which political life appears as the outcome of identifiable action, with agents locatable, causality narrated, and responsibility assigned. I begin with the difficulty that this field can no longer be assumed in these terms. The political-theological tradition secures this relation by locating power at the point of sovereign decision; contemporary governance complicates that decisionist form. Authority circulates through administrative procedures, economic processes, and technical systems that disperse decision-making across sites that resist localization, producing effects that do not readily appear as the deeds of a “who.” Rather than asking what populism is, I examine how political reality continues to appear as the result of attributable action under these conditions. A series of speeches by Donald Trump—the 2017 inaugural address, the 2025 inaugural address, the 2025 address to the United Nations, and the 2026 State of the Union—provides the analytic terrain. These texts are approached not as representative instances but as sites where distinct operations on political intelligibility can be isolated: the transfer of agency from institutions to a unified subject, the temporal closure that secures the relation between action and outcome, the translation of dispersed processes into the language of sovereign action, and the repetition through which these relations are reproduced within routine discourse. These operations do not resolve the instability of attribution. They sustain a field in which political life can be apprehended as the outcome of action even as the conditions that would secure that apprehension recede. Populism, in this sense, does not name a stable object or a discrete political form. It marks a set of practices through which the relation between action and agent is sustained under conditions in which attribution no longer holds without strain.</dc:description>
+          <dc:subject>populism</dc:subject>
+          <dc:subject>political-intelligibility</dc:subject>
+          <dc:subject>attribution-of-action</dc:subject>
+          <dc:subject>distributed-agency</dc:subject>
+          <dc:subject>sovereignty</dc:subject>
+          <dc:subject>political-theology</dc:subject>
+          <dc:subject>donald-trump</dc:subject>
+          <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
+          <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 3, pp. 311-328</dc:source>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:jcrt.org:archives:25.3:donadio</identifier>
+        <datestamp>2026-12-10</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>The New Sultan? Populism and Democratic Disfigurement in Turkey</dc:title>
+          <dc:creator>Mariam Donadio</dc:creator>
+          <dc:publisher>Whitestone Foundation</dc:publisher>
+          <dc:date>2026</dc:date>
+          <dc:type>article</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:language>en</dc:language>
+          <dc:identifier>1530-5228</dc:identifier>
+          <dc:identifier>https://files.jcrt.org/archives/25.3/donadio.pdf</dc:identifier>
+          <dc:relation>https://files.jcrt.org/archives/25.3/donadio.pdf</dc:relation>
+          <dc:description>This article examines the prominence of populism in modern democracies through Nadia Urbinati’s account of democratic disfigurement. Following Urbinati, I argue that populism is a democratic phenomenon that disfigures the three democratic pillars: the people, the principle of majority, and representation. In taking populism’s claim of embodying the true will of the people seriously, I seek to address a fundamental tension in the populism paradigm: the people are both the source of populism’s legitimacy and the limit of its power. In an effort to further understand this tension, I consider the case of Recep Tayyip Erdoğan in Turkey, who has been described as “the new Sultan,” “the most dangerous man in the Middle East,” and a “warning to Europe.” Though Erdoğan poses serious threats to Turkey’s democratic vitality, I argue that his success in consolidating power is not due to his uniqueness as a political actor but instead stems from a long-standing tradition in Turkish politics of constructing and representing “the people” through exclusionary means.</dc:description>
+          <dc:subject>populism</dc:subject>
+          <dc:subject>democratic-disfigurement</dc:subject>
+          <dc:subject>turkey</dc:subject>
+          <dc:subject>recep-tayyip-erdogan</dc:subject>
+          <dc:subject>nadia-urbinati</dc:subject>
+          <dc:subject>political-representation</dc:subject>
+          <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
+          <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 3, pp. 329-341</dc:source>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:jcrt.org:archives:25.3:makili-aliyev</identifier>
+        <datestamp>2026-12-10</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Myths of Miatsum: Political Mythmaking and the Populism at Roots of the Nagorno-Karabakh Conflict</dc:title>
+          <dc:creator>Kamal Makili-Aliyev</dc:creator>
+          <dc:publisher>Whitestone Foundation</dc:publisher>
+          <dc:date>2026</dc:date>
+          <dc:type>article</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:language>en</dc:language>
+          <dc:identifier>1530-5228</dc:identifier>
+          <dc:identifier>https://files.jcrt.org/archives/25.3/makili-aliyev.pdf</dc:identifier>
+          <dc:relation>https://files.jcrt.org/archives/25.3/makili-aliyev.pdf</dc:relation>
+          <dc:description>This article examines the role of political mythmaking in the genesis of nationalist-populist mobilization, focusing on the Armenian Karabakh movement that emerged in the late Soviet period and culminated in the Nagorno-Karabakh conflict. Drawing on theories of political myth and semiotics developed by Roland Barthes and discourse-theoretical approaches to populism associated with Ernesto Laclau, the study argues that mythmaking was not merely rhetorical but constitutive of the movement’s political logic. Through qualitative discourse analysis of inter alia speeches, statements, petitions and media narratives from the late 1980s, the article identifies a cluster of core myths underpinning Karabakh movement’s main demand – miatsum (unification): the narrative of “Greater Armenia,” the claim of a Stalin-imposed historical injustice, the construction of Azerbaijanis as civilizational enemies, the sacralization of Karabakh, and the belief that unification of Karabakh with Armenia would serve as a comprehensive remedy for Armenian political, economic and social grievances. These myths are analyzed as semiotic and discursive formations that naturalized territorial claims, constructed a unified “people” and foreclosed alternative political imaginaries. The article situates the Armenian case within broader debates on populism and nationalism, demonstrating how myth-driven mobilization can erode democratic pluralism and generate self-reinforcing cycles of conflict. It argues that when political projects are grounded in exclusionary historical narratives and irredentist imaginaries, they transform contingent disputes into existential struggles, making compromise structurally difficult. The Karabakh movement provides an important case for understanding the destabilizing potential of nationalist-populist mythmaking and its implications for the future of democracy in post-conflict and transitional societies.</dc:description>
+          <dc:subject>mythology</dc:subject>
+          <dc:subject>armenia</dc:subject>
+          <dc:subject>azerbaijan</dc:subject>
+          <dc:subject>rallies</dc:subject>
+          <dc:subject>territory</dc:subject>
+          <dc:subject>sacralization</dc:subject>
+          <dc:subject>mobilization</dc:subject>
+          <dc:subject>nationalism</dc:subject>
+          <dc:subject>soviet</dc:subject>
+          <dc:subject>post-soviet</dc:subject>
+          <dc:subject>stalin</dc:subject>
+          <dc:subject>lenin</dc:subject>
+          <dc:subject>gorbachev</dc:subject>
+          <dc:subject>perestroika</dc:subject>
+          <dc:subject>glasnost</dc:subject>
+          <dc:subject>hostilities</dc:subject>
+          <dc:subject>ethnic</dc:subject>
+          <dc:subject>autonomy</dc:subject>
+          <dc:subject>minority</dc:subject>
+          <dc:subject>secession</dc:subject>
+          <dc:subject>irredentism</dc:subject>
+          <dc:subject>separatism</dc:subject>
+          <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
+          <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 3, pp. 342-357</dc:source>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:jcrt.org:archives:25.3:peterson</identifier>
+        <datestamp>2026-12-10</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Populism, Nationalism, and the War on Woke</dc:title>
+          <dc:creator>Anna Peterson</dc:creator>
+          <dc:publisher>Whitestone Foundation</dc:publisher>
+          <dc:date>2026</dc:date>
+          <dc:type>article</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:language>en</dc:language>
+          <dc:identifier>1530-5228</dc:identifier>
+          <dc:identifier>https://files.jcrt.org/archives/25.3/peterson.pdf</dc:identifier>
+          <dc:relation>https://files.jcrt.org/archives/25.3/peterson.pdf</dc:relation>
+          <dc:description>This essay examines higher education policy in Florida to illuminate the nationalist and populist moral politics of the contemporary conservative movement in the U.S. It focuses on three main themes. First, it looks at the frames that are used by conservative activists to criticize “woke” elements of higher education policy and articulate a conservative alternative. Second, it looks at the ways that higher education policies embody populist and white Christian nationalist values. Third, it argues that higher education policy in Florida and beyond reflects the turn toward populist authoritarianism that characterizes the second Trump administration.</dc:description>
+          <dc:subject>populism</dc:subject>
+          <dc:subject>higher-education-policy</dc:subject>
+          <dc:subject>florida</dc:subject>
+          <dc:subject>christian-nationalism</dc:subject>
+          <dc:subject>authoritarianism</dc:subject>
+          <dc:subject>the-war-on-woke</dc:subject>
+          <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
+          <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 3, pp. 358-371</dc:source>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:jcrt.org:archives:25.3:smith</identifier>
+        <datestamp>2026-12-10</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>America’s Civil Religion &amp; the American Mythos: Symbols, Rituals, and the Politics of National Belonging</dc:title>
+          <dc:creator>JC Smith</dc:creator>
+          <dc:publisher>Whitestone Foundation</dc:publisher>
+          <dc:date>2026</dc:date>
+          <dc:type>article</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:language>en</dc:language>
+          <dc:identifier>1530-5228</dc:identifier>
+          <dc:identifier>https://files.jcrt.org/archives/25.3/smith.pdf</dc:identifier>
+          <dc:relation>https://files.jcrt.org/archives/25.3/smith.pdf</dc:relation>
+          <dc:description>Whether America was founded as a Christian nation or solely as a secular nation, with a government divorced from religion, has been an ongoing debate. Yet a third, often overlooked, argument suggests that America has always had a civil religion after casting off the yoke of British sovereignty. Through this civil religion, we, as a nation, shape what it means to be American, and Americans, in turn, shape the narrative. Yes, America has a form of religion: the American Civil Religion, established alongside the American Mythos. As Americans, we are religious and pay homage to our symbols, stories, songs, holidays, slogans, mottos, architecture, larger-than-life monuments, and our American Pantheon, for we bestow sacredness upon the national trappings; therefore, we cannot engage in civil disobedience without an established civil piety.</dc:description>
+          <dc:subject>divine-providence</dc:subject>
+          <dc:subject>ceremonial-deism</dc:subject>
+          <dc:subject>civil-piety</dc:subject>
+          <dc:subject>civil-disobedience</dc:subject>
+          <dc:subject>mythology</dc:subject>
+          <dc:subject>ritual</dc:subject>
+          <dc:subject>symbols</dc:subject>
+          <dc:subject>dogma</dc:subject>
+          <dc:subject>schism</dc:subject>
+          <dc:subject>nationalism</dc:subject>
+          <dc:subject>christian-nationalism</dc:subject>
+          <dc:subject>colonization</dc:subject>
+          <dc:subject>pledges</dc:subject>
+          <dc:subject>pilgrimage</dc:subject>
+          <dc:subject>rites</dc:subject>
+          <dc:subject>sacrilegious</dc:subject>
+          <dc:subject>oaths</dc:subject>
+          <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
+          <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 3, pp. 372-395</dc:source>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:jcrt.org:archives:25.3:stanowski</identifier>
+        <datestamp>2026-12-10</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Populism, Symbolic Violence, and Synodality: A Comparative Study of the Pontificates of John Paul II and Francis</dc:title>
+          <dc:creator>Tomasz-Łukasz Stanowski</dc:creator>
+          <dc:publisher>Whitestone Foundation</dc:publisher>
+          <dc:date>2026</dc:date>
+          <dc:type>article</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:language>en</dc:language>
+          <dc:identifier>1530-5228</dc:identifier>
+          <dc:identifier>https://files.jcrt.org/archives/25.3/stanowski.pdf</dc:identifier>
+          <dc:relation>https://files.jcrt.org/archives/25.3/stanowski.pdf</dc:relation>
+          <dc:description>This article offers a philosophical and theological comparison of the pontificates of John Paul II and Francis through the categories of pastoral populism, symbolic violence, and synodality. It argues that the familiar opposition between John Paul II’s doctrinal clarity and Francis’s pastoral, mercy-centered, and synodal language obscures a deeper continuity: both pontificates operate through the representation of a privileged ecclesial subject and thereby shape the conditions under which Catholic voices become audible, credible, or suspect. John Paul II articulates this representative structure through Christological personalism, moral normativity, and juridical-doctrinal primacy; Francis reconfigures it through the language of the People of God, peripheries, discernment, and process. Reading magisterial, liturgical, and synodal texts through a controlled philosophical apparatus drawn from theories of populist representation, symbolic power, performative injury, and the decision on the exception, the article examines how papal authority organizes the recognizability of Catholic form. The comparison follows moral authority, liturgical continuity, and the relation between consultation and decision across both pontificates. The article contends that symbolic violence in the contemporary Church does not consist simply in the exercise of authority, but in the moral classification of disagreement before argument is heard. The central problem, therefore, is not whether truth or mercy should prevail, but how papal representation determines which forms of doctrine, memory, dissent, and fidelity may appear as mature expressions of Catholic form.</dc:description>
+          <dc:subject>pastoral-populism</dc:subject>
+          <dc:subject>symbolic-violence</dc:subject>
+          <dc:subject>synodality</dc:subject>
+          <dc:subject>john-paul-ii</dc:subject>
+          <dc:subject>pope-francis</dc:subject>
+          <dc:subject>papal-authority</dc:subject>
+          <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
+          <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 3, pp. 396-416</dc:source>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+    <record>
+      <header>
+        <identifier>oai:jcrt.org:archives:25.3:zajkovska</identifier>
+        <datestamp>2026-12-10</datestamp>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Religion as a Political Resource: Populistic and Authoritarian Abuses of Religion in Post-Socialist European Countries</dc:title>
+          <dc:creator>Efimija Zajkovska</dc:creator>
+          <dc:publisher>Whitestone Foundation</dc:publisher>
+          <dc:date>2026</dc:date>
+          <dc:type>article</dc:type>
+          <dc:format>application/pdf</dc:format>
+          <dc:language>en</dc:language>
+          <dc:identifier>1530-5228</dc:identifier>
+          <dc:identifier>https://files.jcrt.org/archives/25.3/zajkovska.pdf</dc:identifier>
+          <dc:relation>https://files.jcrt.org/archives/25.3/zajkovska.pdf</dc:relation>
+          <dc:description>In recent years, the world has witnessed an intense instrumentalization of religion as a political resource within populistic and nationalistic projects. Traditional Christian values are frequently misused to promote regressive legislation, destabilize liberal systems, and deepen social divisions. This phenomenon is particularly significant in post-socialist societies, where weak democratic oversight fosters coalitions between ecclesiastical institutions and authoritarian forces that erode human rights and freedoms. The broader context ranges from justifying military aggression, such as Russia’s invasion of Ukraine, to spreading nationalistic myths that undermine democracy. Particular attention is drawn to Local Orthodox Churches aligned with the “Russian World” narrative, which utilize geopolitical rhetoric to transform spiritual matters into tools for ideological mobilization. Consequently, critical thinking within the Church is replaced by propaganda, and faith becomes a means of justifying authoritarian policies rather than promoting peace. Ultimately, these alliances endanger the future of democracy, highlighting an urgent need to clearly distinguish between the spiritual and the political to preserve human rights and democratic values.</dc:description>
+          <dc:subject>religion-and-politics</dc:subject>
+          <dc:subject>populism</dc:subject>
+          <dc:subject>nationalism</dc:subject>
+          <dc:subject>orthodox-church</dc:subject>
+          <dc:subject>russian-world</dc:subject>
+          <dc:subject>democracy</dc:subject>
+          <dc:subject>traditional-values</dc:subject>
+          <dc:subject>human-rights</dc:subject>
+          <dc:rights>© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license (https://creativecommons.org/licenses/by/4.0/). Authors retain copyright.</dc:rights>
+          <dc:source>Journal for Cultural &amp; Religious Theory, ISSN 1530-5228, Vol. 25, No. 3, pp. 417-433</dc:source>
         </oai_dc:dc>
       </metadata>
     </record>

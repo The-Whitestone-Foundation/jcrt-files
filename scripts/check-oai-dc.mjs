@@ -6,8 +6,8 @@ import { spawnSync } from "node:child_process";
 
 const root = path.resolve(import.meta.dirname, "..");
 const xml = fs.readFileSync(path.join(root, "metadata", "oai_dc.xml"), "utf8");
-const schema = path.resolve(root, "..", "jcrt-v2", "scripts", "schemas", "oai", "oai_dc.xsd");
-const records = xml.match(/<oai_dc:dc\b[\s\S]*?<\/oai_dc:dc>/g) || [];
+const schema = path.join(root, "scripts", "schemas", "oai", "oai_dc.xsd");
+const records = [...xml.matchAll(/<identifier>oai:jcrt\.org:archives:([^:<]+):([^<]+)<\/identifier>[\s\S]*?(<oai_dc:dc\b[\s\S]*?<\/oai_dc:dc>)/g)];
 // Two rights regimes, keyed on the article's own dc:date. From 25.2 (2026-08-24)
 // the author retains copyright and the issue is CC BY 4.0; before that the older
 // all-rights text applies. Mirrors jcrt-v2/_config/license.js, as generate-sitemaps.mjs does.
@@ -24,9 +24,12 @@ try {
 		.readdirSync(path.join(root, "metadata", "archives"), { recursive: true })
 		.filter((f) => String(f).endsWith("metadata.json")).length;
 	if (records.length !== expected) throw new Error(`Expected ${expected} Dublin Core records (one per metadata/archives article), found ${records.length}`);
-	for (const [index, record] of records.entries()) {
+	for (const [index, [, issue, slug, record]] of records.entries()) {
 		const date = record.match(/<dc:date>([^<]*)<\/dc:date>/)?.[1] || "";
-		const expectsCcBy = date.slice(0, 10) >= CC_BY_SINCE;
+		const metadataPath = path.join(root, "metadata", "archives", issue, slug, "metadata.json");
+		const issueLicense = /^\d{4}$/.test(date) && fs.existsSync(metadataPath)
+			? JSON.parse(fs.readFileSync(metadataPath, "utf8")).license : "";
+		const expectsCcBy = issueLicense === "https://creativecommons.org/licenses/by/4.0/" || date.slice(0, 10) >= CC_BY_SINCE;
 		if (expectsCcBy) {
 			// CC BY, and specifically BY -- a more restrictive variant slipping in
 			// would still match "creative commons", so name the ones we reject.

@@ -156,7 +156,8 @@ function readArchiveEntries() {
 	const issueMetaCache = new Map();
 	function getIssueMeta(issueSlug) {
 		if (issueMetaCache.has(issueSlug)) return issueMetaCache.get(issueSlug);
-		const indexPath = path.join(ARCHIVES_DIR, issueSlug, "index.njk");
+		const legacyPath = path.join(ARCHIVES_DIR, issueSlug, "index.njk");
+		const indexPath = fs.existsSync(legacyPath) ? legacyPath : path.join(ARCHIVES_DIR, issueSlug, "index.md");
 		let meta = {};
 		try {
 			meta = parseFrontMatter(fs.readFileSync(indexPath, "utf8")) || {};
@@ -177,6 +178,7 @@ function readArchiveEntries() {
 		const issueSlug = parts[0];
 		if (!issueSlug.includes(".")) continue;
 		const fileSlug = path.basename(parts[parts.length - 1], ".md");
+		if (fileSlug === "index") continue;
 
 		let content;
 		try {
@@ -201,7 +203,9 @@ function readArchiveEntries() {
 		const sitemapIgnore = !!data.sitemapIgnore;
 
 		// Resolve date
-		let dateStr = toISODate(data.date);
+		const issuePublication = String(issueMeta.publication_date ?? "");
+		let dateStr = toISODate(data.date) || toISODate(issueMeta.date) ||
+			(/^\d{4}$/.test(issuePublication) ? issuePublication : toISODate(issuePublication));
 		if (!dateStr && issueMeta.year) {
 			dateStr = `${issueMeta.year}-01-01`;
 		}
@@ -326,7 +330,7 @@ function generateOAI(entries) {
 
 	for (const e of filtered) {
 		const oaiId = `oai:jcrt.org:archives:${e.issue}:${e.slug}`;
-		const datestamp = e.dateStr || now.slice(0, 10);
+		const datestamp = e.dateStr.length === 10 ? e.dateStr : now.slice(0, 10);
 
 		lines.push(`    <record>`);
 		lines.push(`      <header>`);
@@ -346,9 +350,7 @@ function generateOAI(entries) {
 			lines.push(`          <dc:creator>${escXml(a)}</dc:creator>`);
 		}
 		lines.push(`          <dc:publisher>${escXml(PUBLISHER_OAI)}</dc:publisher>`);
-		if (datestamp) {
-			lines.push(`          <dc:date>${escXml(datestamp)}</dc:date>`);
-		}
+		lines.push(`          <dc:date>${escXml(e.dateStr || datestamp)}</dc:date>`);
 		lines.push(`          <dc:type>article</dc:type>`);
 		lines.push(`          <dc:format>${escXml(e.canonicalFormat || "text/html")}</dc:format>`);
 		lines.push(`          <dc:language>en</dc:language>`);

@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://jcrt.org/archives/25.3/smith/#article",
+  "name": "America’s Civil Religion & the American Mythos: Symbols, Rituals, and the Politics of National Belonging",
+  "headline": "America’s Civil Religion & the American Mythos: Symbols, Rituals, and the Politics of National Belonging",
+  "description": "JC Smith traces the symbols, narratives, and rituals that sustain American civil religion and shape national belonging.",
+  "url": "https://jcrt.org/archives/25.3/smith/",
+  "inLanguage": "en",
+  "datePublished": "2026",
+  "copyrightNotice": "© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. Authors retain copyright.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "image": "https://files.jcrt.org/images/jcrt-open-graph.webp",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "JC Smith"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Whitestone Publications",
+    "url": "https://thewhitestonefoundation.org/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jcrt.org/archives/25.3/smith/"
+  },
+  "abstract": "Whether America was founded as a Christian nation or solely as a secular nation, with a government divorced from religion, has been an ongoing debate. Yet a third, often overlooked, argument suggests that America has always had a civil religion after casting off the yoke of British sovereignty. Through this civil religion, we, as a nation, shape what it means to be American, and Americans, in turn, shape the narrative. Yes, America has a form of religion: the American Civil Religion, established alongside the American Mythos. As Americans, we are religious and pay homage to our symbols, stories, songs, holidays, slogans, mottos, architecture, larger-than-life monuments, and our American Pantheon, for we bestow sacredness upon the national trappings; therefore, we cannot engage in civil disobedience without an established civil piety.",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "The Journal for Cultural and Religious Theory",
+    "url": "https://jcrt.org",
+    "issn": "1530-5228"
+  },
+  "identifier": "VIxRRp5",
+  "volumeNumber": "25",
+  "issueNumber": "3",
+  "pagination": "372-395",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://files.jcrt.org/archives/25.3/smith.pdf"
+  },
+  "keywords": [
+    "Divine providence",
+    "ceremonial deism",
+    "civil piety",
+    "civil disobedience",
+    "mythology",
+    "ritual",
+    "symbols",
+    "dogma",
+    "schism",
+    "nationalism",
+    "Christian nationalism",
+    "colonization",
+    "pledges",
+    "pilgrimage",
+    "rites",
+    "sacrilegious",
+    "oaths"
+  ]
+}

@@ -73,7 +73,8 @@ export function archiveEntries(v2Root) {
 
 	function getIssueMeta(issueSlug) {
 		if (issueMetaCache.has(issueSlug)) return issueMetaCache.get(issueSlug);
-		const indexPath = path.join(archivesDir, issueSlug, "index.njk");
+		const legacyPath = path.join(archivesDir, issueSlug, "index.njk");
+		const indexPath = fs.existsSync(legacyPath) ? legacyPath : path.join(archivesDir, issueSlug, "index.md");
 		let meta = {};
 		try { meta = parseFrontMatter(fs.readFileSync(indexPath, "utf8")) || {}; }
 		catch { meta = {}; }

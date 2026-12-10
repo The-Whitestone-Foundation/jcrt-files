@@ -15,6 +15,14 @@ All notable changes to jcrt-files (files.jcrt.org). One version per commit; vers
 - Same rebuild: per-folder file-inventory sitemaps plus an XSLT stylesheet served at the canonical /sitemap.xml via a worker rewrite; a legacy citation alias shadowing real files (causing 404s) fixed; CDN folder deployment made auto-discovering instead of hardcoded.
 - Same rebuild: the worker refactored into explicit ponyfill helper modules (http-meta, keys) and a new imageTransform module added for on-the-fly image transforms (w/h/q/f, scale-down, via-guard); the PDF rights check restored as incremental; worker deploy hardened to trim and fall back across Cloudflare API tokens.
 
+## [00.01.86] — 2026-12-10
+chore: regenerate citation and metadata files
+- Notes: chore: regenerate citation and metadata files.
+
+## [00.01.85] — 2026-12-10
+updating name
+- Notes: updating name.
+
 ## [00.01.84] — 2026-12-10
 chore: regenerate file sitemaps and changelog
 - Notes: chore: regenerate file sitemaps and changelog.

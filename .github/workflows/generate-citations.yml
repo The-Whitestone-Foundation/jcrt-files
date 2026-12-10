@@ -71,4 +71,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: regenerate citation and metadata files"
-          git push
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt lost a race with another push; retrying."
+            sleep $((attempt * 5))
+          done
+          exit 1

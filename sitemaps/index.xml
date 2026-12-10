@@ -3,11 +3,11 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<sitemap>
 		<loc>https://files.jcrt.org/sitemaps/archives.xml</loc>
-		<lastmod>2026-09-09</lastmod>
+		<lastmod>2026-12-10</lastmod>
 	</sitemap>
 	<sitemap>
 		<loc>https://files.jcrt.org/sitemaps/citations.xml</loc>
-		<lastmod>2026-09-29</lastmod>
+		<lastmod>2026-12-10</lastmod>
 	</sitemap>
 	<sitemap>
 		<loc>https://files.jcrt.org/sitemaps/docs.xml</loc>
@@ -15,7 +15,7 @@
 	</sitemap>
 	<sitemap>
 		<loc>https://files.jcrt.org/sitemaps/images.xml</loc>
-		<lastmod>2026-09-23</lastmod>
+		<lastmod>2026-12-10</lastmod>
 	</sitemap>
 	<sitemap>
 		<loc>https://files.jcrt.org/sitemaps/religioustheory.xml</loc>

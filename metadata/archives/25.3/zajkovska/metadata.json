@@ -47,20 +47,132 @@
   "identifier": "NNIRvcR",
   "volumeNumber": "25",
   "issueNumber": "3",
-  "pagination": "417-433",
+  "pagination": "421-438",
   "encoding": {
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
     "contentUrl": "https://files.jcrt.org/archives/25.3/zajkovska.pdf"
   },
-  "keywords": [
-    "Religion and politics",
-    "populism",
-    "nationalism",
-    "Orthodox Church",
-    "Russian World",
-    "democracy",
-    "traditional values",
-    "human rights"
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Religion and politics",
+      "termCode": "fst01093842",
+      "url": "https://id.worldcat.org/fast/1093842",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Populism--Religious aspects",
+      "termCode": "fst01766022",
+      "url": "https://id.worldcat.org/fast/1766022",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Nationalism--Religious aspects--Orthodox Eastern Church",
+      "termCode": "fst01033861",
+      "url": "https://id.worldcat.org/fast/1033861",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Christianity and politics--Orthodox Eastern Church",
+      "termCode": "fst02021057",
+      "url": "https://id.worldcat.org/fast/2021057",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Authoritarianism",
+      "termCode": "fst00821640",
+      "url": "https://id.worldcat.org/fast/821640",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Post-communism",
+      "termCode": "fst01072730",
+      "url": "https://id.worldcat.org/fast/1072730",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Human rights",
+      "termCode": "fst00963285",
+      "url": "https://id.worldcat.org/fast/963285",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Russian Invasion of Ukraine, 2022",
+      "termCode": "fst02070637",
+      "url": "https://id.worldcat.org/fast/2070637",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "event"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Eastern Europe",
+      "termCode": "fst01245079",
+      "url": "https://id.worldcat.org/fast/1245079",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Russia",
+      "termCode": "fst01207312",
+      "url": "https://id.worldcat.org/fast/1207312",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    }
   ]
 }

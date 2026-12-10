@@ -47,34 +47,132 @@
   "identifier": "G3eK_Nb",
   "volumeNumber": "25",
   "issueNumber": "3",
-  "pagination": "342-357",
+  "pagination": "342-358",
   "encoding": {
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
     "contentUrl": "https://files.jcrt.org/archives/25.3/makili-aliyev.pdf"
   },
-  "keywords": [
-    "mythology",
-    "Armenia",
-    "Azerbaijan",
-    "rallies",
-    "territory",
-    "sacralization",
-    "mobilization",
-    "nationalism",
-    "Soviet",
-    "post-Soviet",
-    "Stalin",
-    "Lenin",
-    "Gorbachev",
-    "perestroika",
-    "glasnost",
-    "hostilities",
-    "ethnic",
-    "autonomy",
-    "minority",
-    "secession",
-    "irredentism",
-    "separatism"
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Populism",
+      "termCode": "fst01071658",
+      "url": "https://id.worldcat.org/fast/1071658",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Nationalism",
+      "termCode": "fst01033832",
+      "url": "https://id.worldcat.org/fast/1033832",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Myth--Political aspects",
+      "termCode": "fst01031682",
+      "url": "https://id.worldcat.org/fast/1031682",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Irredentism",
+      "termCode": "fst00979486",
+      "url": "https://id.worldcat.org/fast/979486",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Nagorno-Karabakh Conflict (1988-1994)",
+      "termCode": "fst01032175",
+      "url": "https://id.worldcat.org/fast/1032175",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "event"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Barthes, Roland",
+      "termCode": "fst00037338",
+      "url": "https://id.worldcat.org/fast/37338",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "personal"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Laclau, Ernesto, 1935-2014",
+      "termCode": "fst00095572",
+      "url": "https://id.worldcat.org/fast/95572",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "personal"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Armenia",
+      "termCode": "fst01206470",
+      "url": "https://id.worldcat.org/fast/1206470",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Azerbaijan",
+      "termCode": "fst01260665",
+      "url": "https://id.worldcat.org/fast/1260665",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Soviet Union",
+      "termCode": "fst01210281",
+      "url": "https://id.worldcat.org/fast/1210281",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    }
   ]
 }

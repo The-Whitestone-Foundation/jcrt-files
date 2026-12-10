@@ -463,12 +463,15 @@ function generateArchiveCitations() {
 		const season = parseSeason(data) || parseSeason(issueMeta);
 		const parsedDateParts = parseDateParts(data);
 		const issueDateParts = parseDateParts(issueMeta);
-		const hasRealDate = parsedDateParts.length === 3 || issueDateParts.length === 3;
+		const declaredDate = String(issueMeta.publication_date ?? "");
+		const declaredDateParts = /^\d{4}(?:-\d{2}-\d{2})?$/.test(declaredDate)
+			? declaredDate.split("-").map(Number) : [];
+		const hasRealDate = parsedDateParts.length === 3 || issueDateParts.length === 3 || declaredDateParts.length === 3;
 		const dateParts = parsedDateParts.length === 3
 			? parsedDateParts
 			: issueDateParts.length === 3
 				? issueDateParts
-				: year ? [Number(year), 1, 1] : [];
+				: declaredDateParts.length ? declaredDateParts : year ? [Number(year), 1, 1] : [];
 
 		const url = pageUrl;
 

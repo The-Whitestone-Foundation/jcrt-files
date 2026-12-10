@@ -47,18 +47,96 @@
   "identifier": "ac21Xt6",
   "volumeNumber": "25",
   "issueNumber": "3",
-  "pagination": "358-371",
+  "pagination": "359-373",
   "encoding": {
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
     "contentUrl": "https://files.jcrt.org/archives/25.3/peterson.pdf"
   },
-  "keywords": [
-    "populism",
-    "higher education policy",
-    "Florida",
-    "Christian nationalism",
-    "authoritarianism",
-    "the war on woke"
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Populism",
+      "termCode": "fst01071658",
+      "url": "https://id.worldcat.org/fast/1071658",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Nationalism--Religious aspects--Christianity",
+      "termCode": "fst01033855",
+      "url": "https://id.worldcat.org/fast/1033855",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Authoritarianism",
+      "termCode": "fst00821640",
+      "url": "https://id.worldcat.org/fast/821640",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Education, Higher--Political aspects",
+      "termCode": "fst00903087",
+      "url": "https://id.worldcat.org/fast/903087",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Higher education and state",
+      "termCode": "fst00956548",
+      "url": "https://id.worldcat.org/fast/956548",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Florida",
+      "termCode": "fst01205150",
+      "url": "https://id.worldcat.org/fast/1205150",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "United States",
+      "termCode": "fst01204155",
+      "url": "https://id.worldcat.org/fast/1204155",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    }
   ]
 }

@@ -42,12 +42,66 @@
     "encodingFormat": "application/pdf",
     "contentUrl": "https://files.jcrt.org/archives/25.3/donadio.pdf"
   },
-  "keywords": [
-    "populism",
-    "democratic disfigurement",
-    "Turkey",
-    "Recep Tayyip Erdoğan",
-    "Nadia Urbinati",
-    "political representation"
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Populism",
+      "termCode": "fst01071658",
+      "url": "https://id.worldcat.org/fast/1071658",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Democracy",
+      "termCode": "fst00890077",
+      "url": "https://id.worldcat.org/fast/890077",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Representative government and representation",
+      "termCode": "fst01094941",
+      "url": "https://id.worldcat.org/fast/1094941",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Erdoğan, Recep Tayyip",
+      "termCode": "fst00461852",
+      "url": "https://id.worldcat.org/fast/461852",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "personal"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Turkey",
+      "termCode": "fst01208963",
+      "url": "https://id.worldcat.org/fast/1208963",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    }
   ]
 }

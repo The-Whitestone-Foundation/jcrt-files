@@ -47,18 +47,84 @@
   "identifier": "rLJFiyr",
   "volumeNumber": "25",
   "issueNumber": "3",
-  "pagination": "396-416",
+  "pagination": "399-420",
   "encoding": {
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
     "contentUrl": "https://files.jcrt.org/archives/25.3/stanowski.pdf"
   },
-  "keywords": [
-    "pastoral populism",
-    "symbolic violence",
-    "synodality",
-    "John Paul II",
-    "Pope Francis",
-    "papal authority"
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "John Paul II, Pope, 1920-2005",
+      "termCode": "fst00027469",
+      "url": "https://id.worldcat.org/fast/27469",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "personal"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Francis, Pope, 1936-",
+      "termCode": "fst01819146",
+      "url": "https://id.worldcat.org/fast/1819146",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "personal"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Catholic Church",
+      "termCode": "fst00531720",
+      "url": "https://id.worldcat.org/fast/531720",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "corporate"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Papacy",
+      "termCode": "fst01052284",
+      "url": "https://id.worldcat.org/fast/1052284",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Populism--Religious aspects",
+      "termCode": "fst01766022",
+      "url": "https://id.worldcat.org/fast/1766022",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Pastoral theology--Catholic Church",
+      "termCode": "fst01054696",
+      "url": "https://id.worldcat.org/fast/1054696",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    }
   ]
 }

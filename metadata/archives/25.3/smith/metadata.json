@@ -36,29 +36,84 @@
   "identifier": "VIxRRp5",
   "volumeNumber": "25",
   "issueNumber": "3",
-  "pagination": "372-395",
+  "pagination": "374-398",
   "encoding": {
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
     "contentUrl": "https://files.jcrt.org/archives/25.3/smith.pdf"
   },
-  "keywords": [
-    "Divine providence",
-    "ceremonial deism",
-    "civil piety",
-    "civil disobedience",
-    "mythology",
-    "ritual",
-    "symbols",
-    "dogma",
-    "schism",
-    "nationalism",
-    "Christian nationalism",
-    "colonization",
-    "pledges",
-    "pilgrimage",
-    "rites",
-    "sacrilegious",
-    "oaths"
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Civil religion",
+      "termCode": "fst00862624",
+      "url": "https://id.worldcat.org/fast/862624",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Nationalism--Religious aspects--Christianity",
+      "termCode": "fst01033855",
+      "url": "https://id.worldcat.org/fast/1033855",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Myth--Political aspects",
+      "termCode": "fst01031682",
+      "url": "https://id.worldcat.org/fast/1031682",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Symbolism--Political aspects",
+      "termCode": "fst01140753",
+      "url": "https://id.worldcat.org/fast/1140753",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Civil disobedience",
+      "termCode": "fst00862481",
+      "url": "https://id.worldcat.org/fast/862481",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "United States",
+      "termCode": "fst01204155",
+      "url": "https://id.worldcat.org/fast/1204155",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    }
   ]
 }

@@ -15,6 +15,11 @@ import path from "node:path";
 
 const BASE_URL = "https://jcrt.org";
 
+export function siteSourceRoot(checkout) {
+	const src = path.join(checkout, "src");
+	return fs.existsSync(path.join(src, "content")) ? src : checkout;
+}
+
 // ── Front-matter parsing (moved verbatim from generate-citations.mjs) ──
 
 export function parseFrontMatter(content) {
@@ -67,7 +72,7 @@ function walkMd(dir) {
  * Enumeration replicates generate-citations.mjs's generateArchiveCitations.
  */
 export function archiveEntries(v2Root) {
-	const archivesDir = path.join(v2Root, "content", "archives");
+	const archivesDir = path.join(siteSourceRoot(v2Root), "content", "archives");
 	const files = walkMd(archivesDir);
 	const issueMetaCache = new Map();
 
@@ -133,9 +138,10 @@ function normalizePermalink(value) {
  * fileSlug must be unique across both directories.
  */
 export function theoryEntries(v2Root) {
+	const theoryRoot = path.join(siteSourceRoot(v2Root), "content", "religioustheory");
 	const dirs = [
-		{ dirName: "posts", dir: path.join(v2Root, "content", "religioustheory", "posts") },
-		{ dirName: "live", dir: path.join(v2Root, "content", "religioustheory", "live") },
+		{ dirName: "posts", dir: path.join(theoryRoot, "posts") },
+		{ dirName: "live", dir: path.join(theoryRoot, "live") },
 	];
 
 	const entries = [];

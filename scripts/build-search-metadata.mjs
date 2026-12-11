@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { siteSourceRoot } from "./lib/content-entries.mjs";
 
 const FILES_REPO_ROOT = path.resolve(process.cwd());
-const SOURCE_CONTENT_ROOT = path.resolve(FILES_REPO_ROOT, "../jcrt-v2/content");
+const SITE_CHECKOUT = path.resolve(FILES_REPO_ROOT, "../jcrt-v2");
+const SOURCE_CONTENT_ROOT = path.join(siteSourceRoot(SITE_CHECKOUT), "content");
 
 const METADATA_ROOT = path.join(FILES_REPO_ROOT, "metadata");
 const SEARCH_ROOT = path.join(METADATA_ROOT, "search");
@@ -190,7 +192,7 @@ function buildItem(sectionKey, sourcePath, frontmatter, body, toUrl) {
 		description,
 		url,
 		date: limit(frontmatter.date || frontmatter.year || ""),
-		source_path: path.relative(path.resolve(FILES_REPO_ROOT, "../jcrt-v2"), sourcePath).replace(/\\/g, "/"),
+		source_path: path.relative(SITE_CHECKOUT, sourcePath).replace(/\\/g, "/"),
 		updated_at: new Date().toISOString(),
 	};
 }

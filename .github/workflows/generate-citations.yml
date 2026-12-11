@@ -35,6 +35,11 @@ jobs:
             content/religioustheory/posts
             content/religioustheory/live
             _data/legacy-ris-dates.json
+            src/content/archives
+            src/content/authors
+            src/content/religioustheory/posts
+            src/content/religioustheory/live
+            src/_data/legacy-ris-dates.json
           sparse-checkout-cone-mode: false
 
       - name: Setup Node

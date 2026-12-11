@@ -4,6 +4,18 @@
 
 Asset delivery repository for JCRT.
 
+## Run the checks locally
+
+Use Node 24 and Python 3.10 or later. The coverage check reads a sibling `jcrt-v2` checkout.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+npm ci
+npm test
+```
+
 ## TODO (Adam)
 - [x] ~~Grant the `CLOUDFLARE_API_TOKEN` Workers deploy permission.~~ **Resolved
       2026-08-30**: after the re-paste fixed the formatting and the permission grant

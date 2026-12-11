@@ -12,7 +12,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { parseFrontMatter, splitAuthors, isExplicitFalse, archiveEntries, theoryEntries } from "./lib/content-entries.mjs";
+import { parseFrontMatter, splitAuthors, isExplicitFalse, archiveEntries, theoryEntries, siteSourceRoot } from "./lib/content-entries.mjs";
 
 // ── Constants ──────────────────────────────────────────────────────
 const JOURNAL_TITLE = "Journal for Cultural & Religious Theory";
@@ -65,8 +65,9 @@ const FORCE = FLAG_ARGS.has("--force");
 
 const OUT_ARCHIVES = path.join(FILES_ROOT, "citations", "archives");
 const OUT_THEORY = path.join(FILES_ROOT, "citations", "religioustheory");
-const LEGACY_DATE_PATH = path.join(JCRT_V2_ROOT, "_data", "legacy-ris-dates.json");
-const AUTHORS_PATH = path.join(JCRT_V2_ROOT, "content", "authors");
+const SITE_SOURCE = siteSourceRoot(JCRT_V2_ROOT);
+const LEGACY_DATE_PATH = path.join(SITE_SOURCE, "_data", "legacy-ris-dates.json");
+const AUTHORS_PATH = path.join(SITE_SOURCE, "content", "authors");
 
 // ── Helpers ────────────────────────────────────────────────────────
 function sha256(input) {

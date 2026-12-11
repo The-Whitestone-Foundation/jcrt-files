@@ -16,6 +16,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
+import { siteSourceRoot } from "./lib/content-entries.mjs";
 
 // ── Paths ──────────────────────────────────────────────────────────
 const REPO_ROOT = path.resolve(
@@ -26,7 +27,7 @@ const JCRT_V2_ROOT = process.argv[2]
 	? path.resolve(process.argv[2])
 	: path.resolve(REPO_ROOT, "..", "jcrt-v2");
 
-const ARCHIVES_DIR = path.join(JCRT_V2_ROOT, "content", "archives");
+const ARCHIVES_DIR = path.join(siteSourceRoot(JCRT_V2_ROOT), "content", "archives");
 const CITATIONS_DIR = path.join(REPO_ROOT, "citations");
 const OUT_DIR = path.join(REPO_ROOT, "metadata");
 

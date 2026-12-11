@@ -20,7 +20,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
-import { archiveEntries, theoryEntries, splitAuthors } from "./lib/content-entries.mjs";
+import { archiveEntries, theoryEntries, splitAuthors, siteSourceRoot } from "./lib/content-entries.mjs";
 
 // ── Constants ──────────────────────────────────────────────────────
 const OG_IMAGE = "https://files.jcrt.org/images/jcrt-open-graph.webp";
@@ -71,8 +71,9 @@ function nameKey(value) {
 }
 
 const authorIdentifiers = new Map();
-for (const name of fs.readdirSync(path.join(JCRT_V2_ROOT, "content", "authors")).filter((name) => name.endsWith(".md"))) {
-	const data = parseYaml(fs.readFileSync(path.join(JCRT_V2_ROOT, "content", "authors", name), "utf8"));
+const authorsDir = path.join(siteSourceRoot(JCRT_V2_ROOT), "content", "authors");
+for (const name of fs.readdirSync(authorsDir).filter((name) => name.endsWith(".md"))) {
+	const data = parseYaml(fs.readFileSync(path.join(authorsDir, name), "utf8"));
 	const identifiers = [];
 	const orcid = String(data.orcid || "").match(/(?:orcid\.org\/)?(\d{4}-\d{4}-\d{4}-\d{3}[\dX])/i)?.[1];
 	if (orcid) identifiers.push({ "@type": "PropertyValue", propertyID: "ORCID", value: orcid, url: `https://orcid.org/${orcid}` });

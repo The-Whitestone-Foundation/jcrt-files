@@ -14,7 +14,18 @@
   "author": [
     {
       "@type": "Person",
-      "name": "Mariam Donadio"
+      "name": "Mariam Donadio",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0009-0005-0558-7917",
+          "url": "https://orcid.org/0009-0005-0558-7917"
+        }
+      ],
+      "sameAs": [
+        "https://orcid.org/0009-0005-0558-7917"
+      ]
     }
   ],
   "publisher": {

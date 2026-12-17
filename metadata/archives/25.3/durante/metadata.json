@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://jcrt.org/archives/25.3/durante/#article",
+  "name": "Sacralizing the Nation: Nationalism’s Religious Past & the Secular Soteriology of Modernity",
+  "headline": "Sacralizing the Nation: Nationalism’s Religious Past & the Secular Soteriology of Modernity",
+  "description": "Chris Durante traces the sacralization of the nation from biblical Israel to revolutionary France and argues that modern nationalism carries a secular soteriology.",
+  "url": "https://jcrt.org/archives/25.3/durante/",
+  "inLanguage": "en",
+  "datePublished": "2026",
+  "copyrightNotice": "© the author(s). Published in the Journal for Cultural and Religious Theory under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. Authors retain copyright.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "image": "https://files.jcrt.org/images/jcrt-open-graph.webp",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Chris Durante"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Whitestone Publications",
+    "url": "https://thewhitestonefoundation.org/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://jcrt.org/archives/25.3/durante/"
+  },
+  "abstract": "In this essay, I argue that religious understandings of peoplehood, territory and purpose are fundamental to the origins of national identities and that the act of sacralization continues to be operative in the ideologies and paradigms of many modern nation-states. In doing so, I trace the roots of the sacralization of nationhood to the narratives of biblical Israelite nation-building, which entail the adoption of a social imaginary in which a particular ethnic and religious group along with a particular geographical territory came to be viewed as uniquely holy, divinely elected and bestowed with a divine task. Subsequently, drawing primarily upon the case of revolutionary France, I demonstrate that modern ideological nationalism does not depart from such acts of sacralization in that these types of nationalism present us with a kind of secularized sacralization of nationality and accompanying secular form of soteriology.",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "The Journal for Cultural and Religious Theory",
+    "url": "https://jcrt.org",
+    "issn": "1530-5228"
+  },
+  "identifier": "dFGoSIk",
+  "volumeNumber": "25",
+  "issueNumber": "3",
+  "pagination": "439-453",
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://files.jcrt.org/archives/25.3/durante.pdf"
+  },
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Nationalism--Religious aspects",
+      "termCode": "fst01033849",
+      "url": "https://id.worldcat.org/fast/1033849",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Secularization",
+      "termCode": "fst01110738",
+      "url": "https://id.worldcat.org/fast/1110738",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Nation-state",
+      "termCode": "fst01715961",
+      "url": "https://id.worldcat.org/fast/1715961",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Salvation",
+      "termCode": "fst01104418",
+      "url": "https://id.worldcat.org/fast/1104418",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Holy, The",
+      "termCode": "fst00959050",
+      "url": "https://id.worldcat.org/fast/959050",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Covenants--Religious aspects",
+      "termCode": "fst00881917",
+      "url": "https://id.worldcat.org/fast/881917",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "Political theology",
+      "termCode": "fst01069899",
+      "url": "https://id.worldcat.org/fast/1069899",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "topical"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "France",
+      "termCode": "fst01204289",
+      "url": "https://id.worldcat.org/fast/1204289",
+      "inDefinedTermSet": "https://id.worldcat.org/fast/",
+      "additionalProperty": {
+        "@type": "PropertyValue",
+        "name": "authority category",
+        "value": "geographic"
+      }
+    }
+  ]
+}
